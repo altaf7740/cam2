@@ -1,0 +1,16 @@
+[project]
+name = "cam2-stream"
+version = "1.0.0"
+description = "Lightweight MJPEG streaming server for Basler cam2"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "opencv-python",
+    "numpy",
+    "pypylon",
+    "python-dotenv",
+]
+
+[project.scripts]
+cam2 = "main:app"
